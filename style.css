@@ -1,0 +1,122 @@
+/* GENERAL */
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+/* HEADER */
+header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#1e272e;
+    padding:15px;
+}
+
+/* BUTTON STYLE */
+.nav-btn{
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:30px;
+    background:#34495e;
+    transition:0.4s;
+    font-weight:bold;
+}
+
+/* ✨ HOVER MAGIC ✨ */
+.nav-btn:hover{
+    background:#00cec9;
+    color:black;
+    transform:scale(1.1);
+    box-shadow:0 0 15px #00cec9;
+}
+
+/* CARD */
+.card{
+    background:white;
+    width:60%;
+    margin:auto;
+    margin-top:30px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    animation:fadeIn 1s;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.profile{
+    width:150px;
+    border-radius:50%;
+}
+
+.logo{
+    width:80px;
+}
+
+/* BUTTON */
+button{
+    padding:12px 25px;
+    background:#27ae60;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2ecc71;
+    transform:scale(1.1);
+}
+
+/* 🌄 SPECIAL BACKGROUND ONLY FOR ABOUT PAGE */
+.about-bg{
+    background:url("about-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* DARK GLASS EFFECT */
+.glass{
+    background:rgba(255,255,255,0.9);
+}
+
+/* SKILLS GRID */
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill-card{
+    width:200px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.skill-card img{
+    width:100%;
+    height:130px;
+    object-fit:cover;
+}
+
+.skill-card:hover{
+    transform:scale(1.1);
+}
